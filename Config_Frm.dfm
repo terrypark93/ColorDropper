@@ -1,0 +1,19 @@
+object Config_Form: TConfig_Form
+  Left = 289
+  Top = 116
+  BorderStyle = bsDialog
+  Caption = #54872#44221#49444#51221
+  ClientHeight = 246
+  ClientWidth = 383
+  Color = clBtnFace
+  Font.Charset = HANGEUL_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = #44404#47548
+  Font.Style = []
+  KeyPreview = True
+  OldCreateOrder = False
+  Position = poScreenCenter
+  PixelsPerInch = 96
+  TextHeight = 12
+end

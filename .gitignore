@@ -1,0 +1,19 @@
+# Delphi / RAD Studio build output
+*.dcu
+*.ddp
+__history/
+__recovery/
+Win32/
+Win64/
+Debug/
+Release/
+
+# Local IDE and machine-specific files
+*.local
+*.identcache
+*.stat
+*.tvsconfig
+
+# Windows Explorer cache
+Thumbs.db
+Desktop.ini
